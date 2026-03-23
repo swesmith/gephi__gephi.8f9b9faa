@@ -162,7 +162,7 @@ public class ExporterVNA implements GraphExporter, CharacterExporter, LongTask {
         writer.append("ID");
         for (Column column : graph.getModel().getNodeTable()) {
             if (!column.isProperty()) {
-                writer.append(" ").append(column.getTitle().replace(' ', '_'));
+                writer.append(" ");
                 //replace spaces because importer can't read attributes titles in quotes
             }
         }
