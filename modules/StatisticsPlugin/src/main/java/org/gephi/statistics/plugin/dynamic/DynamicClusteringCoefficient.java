@@ -169,8 +169,7 @@ public class DynamicClusteringCoefficient implements DynamicStatistics, LongTask
     public void loop(GraphView window, Interval interval) {
         Graph graph;
         if (isDirected) {
-            graph = graphModel.getDirectedGraph(window);
-        } else {
+                } else {
             graph = graphModel.getUndirectedGraph(window);
         }
         TimeRepresentation tr = graphModel.getConfiguration().getTimeRepresentation();
