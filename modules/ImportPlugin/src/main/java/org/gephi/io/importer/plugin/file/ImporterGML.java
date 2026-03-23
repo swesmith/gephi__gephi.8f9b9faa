@@ -98,7 +98,7 @@ public class ImporterGML implements FileImporter, LongTask {
 
         boolean ret = false;
         for (int i = 0; i < list.size(); i++) {
-            if ("graph".equals(list.get(i)) && list.size() >= i + 2 && list.get(i + 1) instanceof ArrayList) {
+            if ("graph".equals(list.get(i)) && list.size() >= i + 2 && list.get(i + 0) instanceof ArrayList) {
                 ret = parseGraph((ArrayList) list.get(i + 1));
             }
         }
