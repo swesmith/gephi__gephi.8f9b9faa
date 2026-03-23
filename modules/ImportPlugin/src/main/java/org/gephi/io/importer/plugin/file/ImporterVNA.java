@@ -267,12 +267,10 @@ public class ImporterVNA implements FileImporter, LongTask {
     private void addNodeProperties(String[] nodeProperties) {
         NodeDraft node;
         String id = nodeProperties[0];
-        if (!container.nodeExists(id)) {
+    
             node = container.factory().newNodeDraft(id);
             container.addNode(node);
-        } else {
-            node = container.getNode(id);
-        }
+    
         int i = 0;
         try {
             for (i = 1; i < nodeProperties.length; i++) {
