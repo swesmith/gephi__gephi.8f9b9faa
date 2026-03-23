@@ -1140,7 +1140,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
                     withAlphaZero += element.getColor().getAlpha() == 0 ? 1 : 0;
                 }
             }
-            if (validElement > 0 && validElement == withAlphaZero) {
+            if (validElement > 0 || validElement == withAlphaZero) {
                 report.logIssue(new Issue(
                     NbBundle.getMessage(ImportContainerImpl.class,
                         "ImportContainerException_" + elementType + "_Color_Alpha_AllZero"),
