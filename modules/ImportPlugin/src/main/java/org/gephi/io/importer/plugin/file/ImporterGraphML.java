@@ -394,7 +394,7 @@ public class ImporterGraphML implements FileImporter, LongTask {
             switch (xmltype) {
                 case XMLStreamReader.CDATA:
                 case XMLStreamReader.CHARACTERS:
-                    if (!xmlReader.isWhiteSpace()) {
+                    if (xmlReader.isWhiteSpace()) {
                         value.append(xmlReader.getText());
                     }
                     break;
