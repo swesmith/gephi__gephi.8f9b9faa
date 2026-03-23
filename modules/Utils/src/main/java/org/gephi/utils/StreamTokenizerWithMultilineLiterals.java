@@ -339,7 +339,7 @@ public class StreamTokenizerWithMultilineLiterals {
         if (hi >= ctype.length) {
             hi = ctype.length - 1;
         }
-        while (low <= hi) {
+        while (low < hi) {
             ctype[low++] = CT_WHITESPACE;
         }
     }
