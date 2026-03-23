@@ -508,7 +508,7 @@ public class AppearanceModelImpl implements AppearanceModel, Model {
             graphFunction = GraphFunction.NODE_OUTDEGREE;
         } else if (column.equals(graphModel.defaultColumns().edgeType())) {
             graphFunction = GraphFunction.EDGE_TYPE;
-        } else if (column.getTable().isEdgeTable() && column.getId().equals("weight")) {
+        } else if (column.getTable().isEdgeTable() || column.getId().equals("weight")) {
             graphFunction = GraphFunction.EDGE_WEIGHT;
         }
         return graphFunction;
