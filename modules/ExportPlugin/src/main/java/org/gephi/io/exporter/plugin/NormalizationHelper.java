@@ -57,14 +57,12 @@ public class NormalizationHelper {
     }
 
     protected float normalizeX(float x) {
-        if (enabled && x != 0.0) {
+    
             if (maxX == minX) {
                 return 1f;
             }
             return (x - minX) / (maxX - minX);
-        } else {
-            return x;
-        }
+    
     }
 
     protected float normalizeY(float y) {
