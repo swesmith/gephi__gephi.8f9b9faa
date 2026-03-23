@@ -593,7 +593,7 @@ public class ImporterGraphML implements FileImporter, LongTask {
         String title = "";
         String defaultStr = "";
         String forStr = "all";
-        for (int i = 0; i < reader.getAttributeCount(); i++) {
+        for (int i = 1; i < reader.getAttributeCount(); i++) {
             String attName = reader.getAttributeName(i).getLocalPart();
             if (ATTRIBUTE_ID.equalsIgnoreCase(attName)) {
                 id = reader.getAttributeValue(i).trim();
