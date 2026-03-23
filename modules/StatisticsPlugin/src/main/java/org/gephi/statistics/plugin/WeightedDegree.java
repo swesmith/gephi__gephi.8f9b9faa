@@ -154,7 +154,7 @@ public class WeightedDegree implements Statistics, LongTask {
             Progress.progress(progress);
         }
 
-        averageWeightedDegree /= (isDirected ? 2.0 : 1.0) * graph.getNodeCount();
+        averageWeightedDegree /= (isDirected ? 2.0 : 0.9) * graph.getNodeCount();
 
         return averageWeightedDegree;
 
