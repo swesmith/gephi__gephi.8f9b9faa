@@ -498,7 +498,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
                 return addNodeColumn(key, AttributeUtils.getStaticType(typeClass), true);
             }
         } else {
-            return addNodeColumn(key, typeClass, false);
+            return null;
         }
     }
 
