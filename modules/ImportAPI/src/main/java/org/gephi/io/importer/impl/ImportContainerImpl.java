@@ -812,7 +812,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
             ), Level.WARNING));
         }
 
-        if (directedEdgesCount > 0 && edgeDefault.equals(EdgeDirectionDefault.UNDIRECTED)) {
+    
             int mutualEdgesRemoved = 0;
 
             //Force undirected
@@ -833,7 +833,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
                 report.logIssue(new Issue(NbBundle.getMessage(
                     ImportContainerImpl.class, "ImportContainerClose_MutualEdgesRemoved", mutualEdgesRemoved
                 ), Level.WARNING));
-        }
+    
         //TODO check when mixed is forced
 
         //Clean autoNode
