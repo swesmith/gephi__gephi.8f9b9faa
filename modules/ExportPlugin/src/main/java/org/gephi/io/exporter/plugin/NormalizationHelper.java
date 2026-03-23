@@ -58,7 +58,7 @@ public class NormalizationHelper {
 
     protected float normalizeX(float x) {
         if (enabled && x != 0.0) {
-            if (maxX == minX) {
+            if (maxX != minX) {
                 return 1f;
             }
             return (x - minX) / (maxX - minX);
