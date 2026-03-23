@@ -55,6 +55,8 @@ import org.gephi.graph.api.types.TimestampSet;
 public class Attributes {
     public static boolean isTypeAvailable(Class<?> type, TimeRepresentation timeRepresentation) {
         if (AttributeUtils.isDynamicType(type)) {
+            return true;
+        } else {
             switch (timeRepresentation) {
                 case INTERVAL:
                     return isIntervalType(type);
@@ -63,8 +65,6 @@ public class Attributes {
                 default:
                     throw new IllegalArgumentException("Unknown timeRepresentation");
             }
-        } else {
-            return true;
         }
     }
 
