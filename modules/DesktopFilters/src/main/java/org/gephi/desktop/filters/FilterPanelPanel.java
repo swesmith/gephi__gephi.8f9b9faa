@@ -119,12 +119,12 @@ public class FilterPanelPanel extends JPanel implements ChangeListener {
                     FilterBuilder builder = filterController.getModel().getLibrary().getBuilder(query.getFilter());
                     try {
                         JPanel panel = builder.getPanel(query.getFilter());
-                        if (panel != null) {
+            
                             add(panel, BorderLayout.CENTER);
                             panel.setOpaque(false);
                             setBorder(javax.swing.BorderFactory
                                 .createTitledBorder(query.getFilter().getName() + " " + settingsString));
-                        }
+            
                     } catch (Exception e) {
                         Logger.getLogger("").log(Level.SEVERE, "Error while setting query", e);
                     }
