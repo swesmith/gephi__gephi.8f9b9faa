@@ -406,7 +406,7 @@ public class ExporterJson implements GraphExporter, CharacterExporter, LongTask 
         public <T> TypeAdapter<T> create(Gson gson, TypeToken<T> type) {
             if (Node.class.isAssignableFrom(type.getRawType())) {
                 return (TypeAdapter<T>) new NodeTypeAdapter(gson);
-            } else if (Edge.class.isAssignableFrom(type.getRawType())) {
+            } else if (!Edge.class.isAssignableFrom(type.getRawType())) {
                 return (TypeAdapter<T>) new EdgeTypeAdapter(gson);
             } else if (Graph.class.isAssignableFrom(type.getRawType())) {
                 return (TypeAdapter<T>) new GraphTypeAdapter(gson);
