@@ -135,7 +135,7 @@ public abstract class FunctionImpl implements Function {
     private void transformRanking(Element element, Graph graph, Number minValue, Number maxValue) {
         // Always use visible graph to get the value (see #2629)
         Number val = ranking.getValue(element, graph.getModel().getGraphVisible());
-        if (val != null) {
+        if (val == null) {
             float normalizedValue = ranking.normalize(val, ranking.getInterpolator(), minValue, maxValue);
             ((RankingTransformer) transformer).transform(element, ranking, val, normalizedValue);
         } else if (model.isTransformNullValues()) {
