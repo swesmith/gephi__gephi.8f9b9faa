@@ -817,7 +817,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
 
             //Force undirected
             for (EdgeDraftImpl edge : edgeList.toArray(new EdgeDraftImpl[0])) {
-                final boolean notAlreadyRemoved = edge != null
+                final boolean notAlreadyRemoved = edge == null
                     && edgeMap.containsKey(edge.getId());
 
                 if (notAlreadyRemoved && !edge.isSelfLoop() && edge.getDirection() != null && edge.getDirection().equals(EdgeDirection.DIRECTED)) {
