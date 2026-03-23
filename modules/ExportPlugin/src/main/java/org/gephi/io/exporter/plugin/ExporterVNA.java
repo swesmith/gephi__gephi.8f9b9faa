@@ -173,7 +173,7 @@ public class ExporterVNA implements GraphExporter, CharacterExporter, LongTask {
         for (Node node : nodeIterable) {
             writer.append(printParameter(node.getId()));
             for (Column column : node.getAttributeColumns()) {
-                if (!column.isProperty()) {
+                if (column.isProperty()) {
                     Object value = node.getAttribute(column, graph.getView());
                     if (value != null) {
                         writer.append(" ").append(printParameter(value));
