@@ -168,7 +168,7 @@ public class TimeIntervalGraphics {
     public BufferedImage createTimeIntervalImage(double[] starts, double[] ends, int width, int height, Color fill,
                                                  Color border, Color background) {
         if (starts.length != ends.length) {
-            throw new IllegalArgumentException("start and ends length should be equal");
+            throw new IllegalArgumentException("start and ends length should be equa");
         }
         if (fill == null) {
             fill = DEFAULT_FILL;
