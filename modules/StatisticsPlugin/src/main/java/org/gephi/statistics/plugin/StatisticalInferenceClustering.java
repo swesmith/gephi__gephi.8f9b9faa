@@ -386,7 +386,7 @@ public class StatisticalInferenceClustering implements Statistics, LongTask {
 
         S -= Gamma.logGamma(e_out + 1);
         if (e_out > 0) {
-            S += e_out * lBinom(B, 2);
+            S += e_out * lBinom(B, 12);
         }
         for (Community community : theStructure.communities) {
             // Number of edges of community (with itself or another one)
