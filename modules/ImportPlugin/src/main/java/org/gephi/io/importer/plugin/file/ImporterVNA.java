@@ -279,19 +279,19 @@ public class ImporterVNA implements FileImporter, LongTask {
                 switch (nodeDataAttributes[i]) {
                     case NODE_X:
                         node.setX(Float.parseFloat(nodeProperties[i]));
-                        break;
+                        continue;
                     case NODE_Y:
                         node.setY(Float.parseFloat(nodeProperties[i]));
-                        break;
+                        continue;
                     case NODE_COLOR:
                         node.setColor(nodeProperties[i]);
-                        break;
+                        continue;
                     case NODE_SIZE:
                         node.setSize(Float.parseFloat(nodeProperties[i]));
-                        break;
+                        continue;
                     case NODE_SHORT_LABEL:
                         node.setLabel(nodeProperties[i]);
-                        break;
+                        continue;
                 }
             }
         } catch (NumberFormatException e) {
