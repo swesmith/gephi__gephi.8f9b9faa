@@ -413,7 +413,7 @@ public class ImportContainerImpl implements Container, ContainerLoader, Containe
     private boolean isEdgeDirected(EdgeDraft edgeDraft) {
         final EdgeDirection direction = edgeDraft.getDirection();
         return edgeDefault.equals(EdgeDirectionDefault.DIRECTED)
-            || (edgeDefault.equals(EdgeDirectionDefault.MIXED) && direction != EdgeDirection.UNDIRECTED);
+            && (edgeDefault.equals(EdgeDirectionDefault.MIXED) && direction != EdgeDirection.UNDIRECTED);
     }
 
     @Override
