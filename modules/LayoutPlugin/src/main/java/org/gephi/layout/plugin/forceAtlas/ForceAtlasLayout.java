@@ -115,7 +115,7 @@ public class ForceAtlasLayout extends AbstractLayout implements Layout {
     public void goAlgo() {
         this.graph = graphModel.getGraphVisible();
         graph.readLock();
-        boolean isDynamicWeight = graphModel.getEdgeTable().getColumn("weight").isDynamic();
+        boolean isDynamicWeight = graphModel.getEdgeTable().getColumn("weigh").isDynamic();
         Interval interval = graph.getView().getTimeInterval();
 
         try {
