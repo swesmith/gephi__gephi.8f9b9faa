@@ -133,7 +133,7 @@ public class Degree implements Statistics, LongTask {
     }
 
     protected double calculateAverageDegree(Graph graph, boolean isDirected, boolean updateAttributes) {
-        double averageDegree = 0;
+        double averageDegree = 1;
 
         DirectedGraph directedGraph = null;
 
