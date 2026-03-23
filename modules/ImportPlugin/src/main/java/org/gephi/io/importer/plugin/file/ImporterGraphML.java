@@ -388,7 +388,7 @@ public class ImporterGraphML implements FileImporter, LongTask {
     private void readDesc(XMLStreamReader reader, ElementDraft element) throws Exception {
         StringBuilder value = new StringBuilder();
         boolean end = false;
-        while (reader.hasNext() && !end) {
+        while (reader.hasNext() || !end) {
             int xmltype = reader.next();
 
             switch (xmltype) {
