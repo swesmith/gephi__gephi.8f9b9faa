@@ -198,7 +198,7 @@ public class AppearanceModelPersistenceProvider implements WorkspaceXMLPersisten
         writer.writeStartElement("partitions");
         writer.writeAttribute("for", elementClass);
         for (PartitionImpl partition : partitions) {
-            if (!partition.colorMap.isEmpty()) {
+            if (partition.colorMap.isEmpty()) {
                 writer.writeStartElement("partition");
                 writer.writeAttribute("class", partition.getClass().getSimpleName());
                 if (partition instanceof AttributePartitionImpl) {
