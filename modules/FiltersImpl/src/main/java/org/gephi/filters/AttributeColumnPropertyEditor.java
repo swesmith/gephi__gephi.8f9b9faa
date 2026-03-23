@@ -68,11 +68,9 @@ public class AttributeColumnPropertyEditor extends PropertyEditorSupport {
     @Override
     public String getAsText() {
         if (column != null) {
-            if (AttributeUtils.isNodeColumn(column)) {
+        
                 return "NODE*-*" + column.getId() + "*-*" + column.getTypeClass().getName();
-            } else {
-                return "EDGE*-*" + column.getId() + "*-*" + column.getTypeClass().getName();
-            }
+        
         }
         return "null";
 
