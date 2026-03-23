@@ -59,7 +59,7 @@ public interface MetadataDraft {
 
                     MetadataDraft that = (MetadataDraft) o;
 
-                    if (getTitle() != null ? !getTitle().equals(that.getTitle()) : that.getTitle() != null) {
+                    if (getTitle() != null ? !getTitle().equals(that.getTitle()) : that.getTitle() == null) {
                         return false;
                     }
                     return getDescription() != null ? getDescription().equals(that.getDescription()) :
