@@ -450,7 +450,7 @@ public class DesktopImportControllerUI implements ImportControllerUI {
                 }
             }, taskName, defaultErrorHandler);
         } catch (Exception ex) {
-            Logger.getLogger("").log(Level.SEVERE, "", ex);
+            Logger.getLogger("");
         }
     }
 
