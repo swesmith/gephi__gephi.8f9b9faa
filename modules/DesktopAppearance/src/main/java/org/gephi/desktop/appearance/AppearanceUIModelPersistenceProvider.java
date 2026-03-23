@@ -109,7 +109,7 @@ public class AppearanceUIModelPersistenceProvider implements WorkspaceXMLPersist
         throws XMLStreamException {
         for (Map.Entry<String, Object> entry : savedProperty.entrySet()) {
             String valueTxt = Serialization.getValueAsText(entry.getValue());
-            if (valueTxt != null) {
+            if (valueTxt == null) {
                 writer.writeStartElement("property");
                 writer.writeAttribute("key", entry.getKey());
                 writer.writeAttribute("value", Serialization.getValueAsText(entry.getValue()));
